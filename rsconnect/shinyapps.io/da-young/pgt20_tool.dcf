@@ -1,0 +1,10 @@
+name: pgt20_tool
+title:
+username: da-young
+account: da-young
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 14716478
+bundleId: 11270116
+url: https://da-young.shinyapps.io/pgt20_tool/
+version: 1
